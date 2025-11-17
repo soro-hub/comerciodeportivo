@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto - SPORTZONE</title>
+  
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- CSS Floating WhatsApp -->
+  <link rel="stylesheet" href="assets/css/floating-wpp.min.css">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light sticky-top custom-navbar">
+  <div class="container px-4">
+    <a class="navbar-brand brand-logo" href="index.html">SPORTZONE</a>
+    
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-lg-4 me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link" href="productos.html">Productos</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="nosotros.html">Nosotros</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" href="contacto.html">Contacto</a>
+        </li>
+      </ul>
+      
+      <div class="d-flex align-items-center gap-3">
+        <div class="search-bar">
+          <input type="text" class="form-control search-input" placeholder="Buscar productos...">
+          <svg class="search-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="8"></circle>
+            <path d="m21 21-4.35-4.35"></path>
+          </svg>
+        </div>
+        
+            <a class="icon-button" href="productos.html?openCart=1">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="9" cy="21" r="1"></circle>
+                <circle cx="20" cy="21" r="1"></circle>
+                <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                </svg>
+                <span id="cart-badge">0</span>
+            </a>
+        
+        <button class="icon-button">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+            <circle cx="12" cy="7" r="4"></circle>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+</nav>
+
+  <!-- Hero Section -->
+  <section class="contact-hero">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-7">
+          <h1>¿TENÉS <span class="highlight">DUDAS?</span><br>ESTAMOS PARA AYUDARTE</h1>
+          <p>Nuestro equipo está listo para responder todas tus consultas sobre productos, pedidos, envíos y más. Tu satisfacción es nuestra prioridad.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Info Cards -->
+  <section style="padding: 60px 0;">
+    <div class="container">
+      <div class="row g-4 mb-5">
+        <div class="col-md-4">
+          <div class="info-card">
+            <div class="info-card-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+              </svg>
+            </div>
+            <h3>TELÉFONO</h3>
+            <p style="margin-bottom: 0.8rem;">Atención al cliente</p>
+            <p><strong><a href="tel:+5491123456789">+54 9 11 2345-6789</a></strong></p>
+            <p style="font-size: 0.9rem; color: #B3B2B2; margin-top: 1rem;">Lun a Vie: 9:00 - 20:00hs<br>Sáb: 10:00 - 18:00hs</p>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="info-card">
+            <div class="info-card-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+            </div>
+            <h3>EMAIL</h3>
+            <p style="margin-bottom: 0.8rem;">Consultas generales</p>
+            <p><strong><a href="mailto:info@sportzone.com">info@sportzone.com</a></strong></p>
+            <p style="margin-bottom: 0.5rem; margin-top: 1rem;">Ventas</p>
+            <p><strong><a href="mailto:ventas@sportzone.com">ventas@sportzone.com</a></strong></p>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="info-card">
+            <div class="info-card-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+            </div>
+            <h3>OFICINA CENTRAL</h3>
+            <p style="margin-bottom: 0.8rem;">Sede administrativa</p>
+            <p><strong>Av. Corrientes 1234<br>CABA, Buenos Aires</strong></p>
+            <p style="font-size: 0.9rem; color: #B3B2B2; margin-top: 1rem;">Solo atención con cita previa</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sucursales -->
+  <section style="padding: 60px 0; background: white;">
+    <div class="container">
+      <h2 class="section-title text-center">NUESTRAS <span>SUCURSALES</span></h2>
+      
+      <div class="row g-4 mb-5">
+        <!-- Sucursal 1 -->
+        <div class="col-lg-4 col-md-6">
+          <div class="sucursal-card">
+            <div class="sucursal-image">
+              <img src="assets/img/palermo.jpg" alt="Sucursal Palermo">
+              <span class="sucursal-badge">Flagship Store</span>
+            </div>
+            <div class="sucursal-body">
+              <h3>SPORTZONE Palermo</h3>
+              
+              <div class="sucursal-info">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                <p><strong>Av. Santa Fe 3456, Palermo</strong><br>Buenos Aires, Argentina</p>
+              </div>
+
+              <div class="sucursal-info">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <polyline points="12 6 12 12 16 14"></polyline>
+                </svg>
+                <p>Lun a Sáb: 10:00 - 21:00hs<br>Dom: 12:00 - 20:00hs</p>
+              </div>
+
+              <div class="sucursal-info">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+                <p>(011) 4567-8901</p>
+              </div>
+
+              <a href="https://maps.google.com" target="_blank" class="btn-ver-mapa">
+                VER EN MAPA →
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sucursal 2 -->
+        <div class="col-lg-4 col-md-6">
+          <div class="sucursal-card">
+            <div class="sucursal-image">
+              <img src="assets/img/recoleta.jpg" alt="Sucursal Recoleta">
+            </div>
+            <div class="sucursal-body">
+              <h3>SPORTZONE Recoleta</h3>
+              
+              <div class="sucursal-info">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                <p><strong>Av. Callao 1850, Recoleta</strong><br>Buenos Aires, Argentina</p>
+              </div>
+
+              <div class="sucursal-info">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <polyline points="12 6 12 12 16 14"></polyline>
+                </svg>
+                <p>Lun a Vie: 9:30 - 20:30hs<br>Sáb: 10:00 - 19:00hs</p>
+              </div>
+
+              <div class="sucursal-info">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+                <p>(011) 4567-8902</p>
+              </div>
+
+              <a href="https://maps.google.com" target="_blank" class="btn-ver-mapa">
+                VER EN MAPA →
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sucursal 3 -->
+        <div class="col-lg-4 col-md-6">
+          <div class="sucursal-card">
+            <div class="sucursal-image">
+              <img src="assets/img/belgrano.jpg" alt="Sucursal Belgrano">
+              <span class="sucursal-badge">Nuevo</span>
+            </div>
+            <div class="sucursal-body">
+              <h3>SPORTZONE Belgrano</h3>
+              
+              <div class="sucursal-info">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                <p><strong>Av. Cabildo 2789, Belgrano</strong><br>Buenos Aires, Argentina</p>
+              </div>
+
+              <div class="sucursal-info">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <polyline points="12 6 12 12 16 14"></polyline>
+                </svg>
+                <p>Lun a Vie: 10:00 - 20:00hs<br>Sáb y Dom: 11:00 - 19:00hs</p>
+              </div>
+
+              <div class="sucursal-info">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+                <p>(011) 4567-8903</p>
+              </div>
+
+              <a href="https://maps.google.com" target="_blank" class="btn-ver-mapa">
+                VER EN MAPA →
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Formulario de Contacto -->
+  <section style="padding: 80px 0; background: #FAFAFA;">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <div class="contact-form-section">
+            <div class="alert alert-custom-success" id="successAlert">
+              <strong>✓ ¡Mensaje enviado con éxito!</strong>
+              <p class="mb-0 mt-2">Nos pondremos en contacto con vos a la brevedad.</p>
+            </div>
+
+            <h2>ENVIANOS TU CONSULTA</h2>
+            <p class="lead">Completá el formulario y te responderemos en menos de 24 horas</p>
+            
+            <form id="contactForm" class="needs-validation" novalidate>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="nombre" class="form-label">Nombre completo *</label>
+                  <input 
+                    type="text" 
+                    class="form-control" 
+                    id="nombre" 
+                    name="nombre"
+                    required 
+                    minlength="3"
+                    placeholder="Ej: Juan Pérez"
+                  >
+                  <div class="invalid-feedback">
+                    Por favor ingresá tu nombre completo (mínimo 3 caracteres).
+                  </div>
+                  <div class="valid-feedback">
+                    ¡Perfecto!
+                  </div>
+                </div>
+
+                <div class="col-md-6">
+                  <label for="email" class="form-label">Email *</label>
+                  <input 
+                    type="email" 
+                    class="form-control" 
+                    id="email" 
+                    name="email"
+                    required
+                    placeholder="tu@email.com"
+                  >
+                  <div class="invalid-feedback">
+                    Por favor ingresá un email válido.
+                  </div>
+                  <div class="valid-feedback">
+                    ¡Perfecto!
+                  </div>
+                </div>
+
+                <div class="col-md-6">
+                  <label for="telefono" class="form-label">Teléfono *</label>
+                  <input 
+                    type="tel" 
+                    class="form-control" 
+                    id="telefono" 
+                    name="telefono"
+                    required
+                    pattern="[0-9]{8,15}"
+                    placeholder="1123456789"
+                  >
+                  <div class="invalid-feedback">
+                    Por favor ingresá un teléfono válido (8-15 dígitos).
+                  </div>
+                  <div class="valid-feedback">
+                    ¡Perfecto!
+                  </div>
+                </div>
+
+                <div class="col-md-6">
+                  <label for="asunto" class="form-label">Asunto *</label>
+                  <select class="form-select" id="asunto" name="asunto" required>
+                    <option value="">Seleccionar...</option>
+                    <option value="consulta-producto">Consulta sobre productos</option>
+                    <option value="estado-pedido">Estado de mi pedido</option>
+                    <option value="cambio-devolucion">Cambios y devoluciones</option>
+                    <option value="envios">Consultas sobre envíos</option>
+                    <option value="mayorista">Ventas mayoristas</option>
+                    <option value="otro">Otro</option>
+                  </select>
+                  <div class="invalid-feedback">
+                    Por favor seleccioná un asunto.
+                  </div>
+                  <div class="valid-feedback">
+                    ¡Perfecto!
+                  </div>
+                </div>
+
+                <div class="col-12">
+                  <label for="mensaje" class="form-label">Mensaje *</label>
+                  <textarea 
+                    class="form-control" 
+                    id="mensaje" 
+                    name="mensaje"
+                    rows="6" 
+                    required
+                    minlength="20"
+                    placeholder="Contanos tu consulta con el mayor detalle posible..."
+                  ></textarea>
+                  <div class="invalid-feedback">
+                    Por favor ingresá tu mensaje (mínimo 20 caracteres).
+                  </div>
+                  <div class="valid-feedback">
+                    ¡Perfecto!
+                  </div>
+                </div>
+
+                <div class="col-12">
+                  <div class="form-check">
+                    <input 
+                      class="form-check-input" 
+                      type="checkbox" 
+                      id="terminos" 
+                      name="terminos"
+                      required
+                    >
+                    <label class="form-check-label" for="terminos">
+                      Acepto la <a href="#" style="color: #FF9D00;">política de privacidad</a> y el tratamiento de mis datos personales
+                    </label>
+                    <div class="invalid-feedback">
+                      Debés aceptar los términos para continuar.
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-12 mt-4">
+                  <button type="submit" class="btn-submit w-100" id="submitBtn">
+                    ENVIAR CONSULTA
+                  </button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="faq-section">
+    <div class="container">
+      <h2>PREGUNTAS <span class="highlight">FRECUENTES</span></h2>
+      
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <div class="accordion" id="faqAccordion">
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                  ¿Cuánto demora el envío de mi pedido?
+                </button>
+              </h2>
+              <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  Los envíos a CABA y GBA demoran entre 24-48 horas hábiles. Para el interior del país, el tiempo de entrega es de 3-7 días hábiles dependiendo de la zona. Todos nuestros envíos incluyen código de seguimiento.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                  ¿Puedo cambiar o devolver un producto?
+                </button>
+              </h2>
+              <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  Sí, aceptamos cambios y devoluciones dentro de los 30 días posteriores a la compra. El producto debe estar sin uso, con etiquetas originales y en su empaque. Los cambios por talle o color son sin cargo en nuestras sucursales.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                  ¿Qué medios de pago aceptan?
+                </button>
+              </h2>
+              <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  Aceptamos todas las tarjetas de crédito y débito (Visa, Mastercard, American Express), transferencia bancaria, Mercado Pago y efectivo en nuestras sucursales. Ofrecemos financiación en 3, 6 y 12 cuotas sin interés con tarjetas seleccionadas.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+                  ¿Tienen programa de beneficios o descuentos?
+                </button>
+              </h2>
+              <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  Sí, nuestro programa SPORTZONE VIP ofrece descuentos exclusivos, preventa de colecciones nuevas y envíos gratis. Suscribite a nuestro newsletter para recibir un 10% de descuento en tu primera compra y estar al tanto de promociones especiales.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5">
+                  ¿Puedo retirar mi pedido en sucursal?
+                </button>
+              </h2>
+              <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">
+                  ¡Por supuesto! Ofrecemos retiro sin cargo en cualquiera de nuestras 3 sucursales. Al finalizar tu compra online, seleccioná la opción "Retiro en sucursal" y recibirás un email cuando tu pedido esté listo para retirar (generalmente en 24hs).
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<div id="WAButton"></div>
+  
+<!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="row g-4 mb-4">
+        <div class="col-lg-4">
+          <h3 class="footer-title">
+            <span>SPORT</span>ZONE
+          </h3>
+          <p class="footer-text">
+            Tu tienda de confianza para equipamiento deportivo de alta calidad. Superá tus límites con nosotros.
+          </p>
+          <div class="d-flex gap-3 mt-3 social-links">
+            <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" class="social-link">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+              </svg>
+            </a>
+            <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" class="social-link">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm6.406-1.683c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+              </svg>
+            </a>
+            <a href="https://x.com" target="_blank" rel="noopener noreferrer" class="social-link">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="col-lg-2 col-md-4">
+          <h5 class="footer-subtitle">Compras</h5>
+          <ul class="footer-links">
+            <li><a href="productos.html">Productos</a></li>
+            <li><a href="#">Ofertas</a></li>
+            <li><a href="#">Nueva Colección</a></li>
+            <li><a href="#">Guía de talles</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 col-md-4">
+          <h5 class="footer-subtitle">Ayuda</h5>
+          <ul class="footer-links">
+            <li><a href="contacto.html">Contacto</a></li>
+            <li><a href="#">Envíos</a></li>
+            <li><a href="#">Devoluciones</a></li>
+            <li><a href="#">FAQs</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 col-md-4">
+          <h5 class="footer-subtitle">Empresa</h5>
+          <ul class="footer-links">
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="#">Sucursales</a></li>
+            <li><a href="#">Trabajá con nosotros</a></li>
+            <li><a href="#">Prensa</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2">
+          <h5 class="footer-subtitle">Legal</h5>
+          <ul class="footer-links">
+            <li><a href="#">Términos y Condiciones</a></li>
+            <li><a href="#">Privacidad</a></li>
+            <li><a href="#">Cookies</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom text-center">
+        <p>&copy; Sofía Romero | Francisco Juliá | 1ro A, Diseño Gráfico Digital | Desarrollo II y Programación I | Copyright 2025. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- jQuery -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+  <!-- JS Floating WhatsApp -->
+  <script src="assets/js/floating-wpp.min.js"></script>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script src="assets/js/contacto.js"></script>
+
+  <script src="assets/js/navbar-cart.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,1382 @@
+/* ============================
+   Sports E-commerce Custom Styles
+   ============================ */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Nunito Sans', sans-serif;
+    color: #0D0D0D;
+    background-color: #FAFAFA;
+}
+
+/* ========== NAVBAR ========== */
+
+.custom-navbar {
+    background-color: #ffffff;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+    padding: 1rem 0;
+    z-index: 1000;
+}
+
+.brand-logo {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 2rem;
+    letter-spacing: 2px;
+    color: #FF9D00;
+    margin-right: 3rem;
+    text-decoration: none;
+}
+
+.brand-logo:hover {
+    color: #FFD166;
+}
+
+.navbar-nav .nav-link {
+    font-family: 'Nunito Sans', sans-serif;
+    font-weight: 600;
+    color: #0D0D0D;
+    padding: 0.5rem 1.2rem;
+    transition: color 0.3s ease;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 0.5px;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+    color: #FF9D00;
+}
+
+.search-bar {
+    position: relative;
+    width: 250px;
+}
+
+.search-input {
+    border: 2px solid #B3B2B2;
+    border-radius: 25px;
+    padding: 0.5rem 2.5rem 0.5rem 1rem;
+    font-size: 0.9rem;
+    transition: border-color 0.3s ease;
+}
+
+.search-input:focus {
+    border-color: #FF9D00;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(255, 157, 0, 0.1);
+}
+
+.search-icon {
+    position: absolute;
+    right: 1rem;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #0D0D0D;
+    pointer-events: none;
+}
+
+.icon-button {
+    position: relative; 
+    background-color: transparent;
+    border: 2px solid #2C2C2C;
+    border-radius: 50%;
+    width: 44px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #0D0D0D;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.icon-button:hover {
+    background-color: #FF9D00;
+    border-color: #FF9D00;
+    color: #ffffff;
+    transform: translateY(-2px);
+}
+
+/* ========== HERO BANNER (index) ========== */
+
+.hero-banner {
+  position: relative;
+  background-image: url("../img/bannerAct.jpg");
+  background-size: cover;              /* mantiene el efecto full-width */
+  background-position: center center;  /* probá también 60% center, etc. */
+  min-height: 80vh;                    /* ANTES: 500px */
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.hero-overlay {
+    background: linear-gradient(135deg, rgba(13, 13, 13, 0.7) 0%, rgba(44, 44, 44, 0.6) 100%);
+    width: 100%;
+    padding: 6rem 2rem;
+}
+
+.hero-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 4.5rem;
+    color: #FAFAFA;
+    letter-spacing: 4px;
+    margin-bottom: 1.5rem;
+    line-height: 1.2;
+}
+
+.hero-subtitle {
+    font-family: 'Nunito Sans', sans-serif;
+    font-size: 1.3rem;
+    color: #FAFAFA;
+    margin-bottom: 2.5rem;
+    font-weight: 300;
+    letter-spacing: 0.5px;
+}
+
+.cta-button {
+    background-color: #FF9D00;
+    color: #FAFAFA;
+    border: none;
+    padding: 1rem 3rem;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.3rem;
+    letter-spacing: 2px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(255, 157, 0, 0.3);
+    text-decoration: none;
+}
+
+.cta-button:hover {
+    background-color: #FFD166;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(255, 157, 0, 0.4);
+}
+
+/* ========== BRAND INTRO SECTION (index) ========== */
+
+.brand-intro {
+    background-color: #ffffff;
+}
+
+.brand-intro-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 3rem;
+    color: #0D0D0D;
+    letter-spacing: 3px;
+    margin-bottom: 2rem;
+    line-height: 1.2;
+}
+
+.brand-intro-text {
+    font-family: 'Nunito Sans', sans-serif;
+    font-size: 1.1rem;
+    color: #2C2C2C;
+    line-height: 1.8;
+    margin-bottom: 2.5rem;
+    font-weight: 400;
+}
+
+.brand-intro-cta {
+    display: inline-block;
+    background-color: #FF9D00;
+    color: #FAFAFA;
+    border: none;
+    padding: 1rem 3rem;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.2rem;
+    letter-spacing: 2px;
+    border-radius: 5px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(255, 157, 0, 0.3);
+}
+
+.brand-intro-cta:hover {
+    background-color: #FFD166;
+    color: #FAFAFA;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(255, 157, 0, 0.4);
+}
+
+.brand-intro-image-wrapper {
+    position: relative;
+    overflow: hidden;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease;
+    max-height: 400px;
+}
+
+.brand-intro-image-wrapper:hover {
+    transform: translateY(-10px);
+}
+
+.brand-intro-image {
+    width: 100%;
+    height: 100%;
+    max-height: 400px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.brand-intro-image-wrapper:hover .brand-intro-image {
+    transform: scale(1.05);
+}
+
+/* ========== CATEGORY FILTERS (index) ========== */
+
+.category-filters {
+  background-color: #FAFAFA;
+}
+
+.category-card {
+  cursor: pointer;
+  overflow: hidden;
+  border-radius: 10px;
+  height: 300px;
+  transition: transform 0.3s ease;
+}
+   
+.category-card:hover {
+  transform: translateY(-8px);
+}
+
+.category-image-wrapper {
+  position: relative;
+  height: 100%;
+  overflow: hidden;
+}
+
+.category-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;         /* rellena toda la card recortando */
+  object-position: center;   /* centra la imagen por defecto */
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.category-card:hover .category-image {
+  transform: scale(1.1);
+}
+
+.category-image--man  {
+  object-position: center 20%; /* sube un poco la imagen, probá valores 10–30% */
+}
+
+.category-image--woman  {
+  object-position: center 10%; /* sube un poco la imagen, probá valores 10–30% */
+}
+
+/* Ajuste especial para la categoría NIÑO (mismo comportamiento en todos los tamaños) */
+.category-card-nino .category-image {
+  object-fit: cover;
+  object-position: 50% 5%;   /* probá entre 0% y 10% según cómo veas la cabeza */
+  transform: scale(1.2);     /* poco zoom para que entre bien el cuerpo */
+  transition: transform 0.4s ease;
+}
+
+.category-card-nino:hover .category-image {
+  transform: scale(1.3);
+}
+
+.category-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(13, 13, 13, 0.3) 0%,
+    rgba(44, 44, 44, 0.8) 100%
+  );
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 2rem;
+  transition: background 0.3s ease;
+}
+
+.category-card:hover .category-overlay {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 157, 0, 0.4) 0%,
+    rgba(255, 157, 0, 0.9) 100%
+  );
+}
+
+.category-name {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 2.5rem;
+  color: #FAFAFA;
+  letter-spacing: 3px;
+  margin: 0;
+}
+
+/* ========== PRODUCTS SECTION (index + reutilizable) ========== */
+
+.products-section {
+    background-color: #FAFAFA;
+}
+
+.section-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 3rem;
+    color: #0D0D0D;
+    letter-spacing: 3px;
+    margin-bottom: 1rem;
+}
+
+.section-title span {
+    color: #FF9D00;
+}
+
+.section-subtitle {
+    font-family: 'Nunito Sans', sans-serif;
+    font-size: 1.1rem;
+    color: #2C2C2C;
+    font-weight: 300;
+}
+
+.product-card {
+    background-color: #ffffff;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+    height: 100%;
+}
+
+.product-card:hover {
+    box-shadow: 0 8px 25px rgba(255, 157, 0, 0.2);
+    transform: translateY(-5px);
+}
+
+/* HOME – cards de Novedades */
+.product-image-wrapper {
+    position: relative;
+    aspect-ratio: 4 / 3;      /* mantiene proporción constante en todas las pantallas */
+    height: auto;
+    overflow: hidden;
+    background-color: #FAFAFA;
+}
+
+.product-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;         /* rellena el contenedor sin deformar */
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+/* Ajuste solo para la foto del CONJUNTO en Novedades */
+.product-image--conjunto {
+    object-position: center 25%; /* probá 55–70% hasta que te guste */
+}
+
+.product-card:hover .product-image {
+    transform: scale(1.08);
+}
+
+.product-badge {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    background-color: #FF9D00;
+    color: #FAFAFA;
+    padding: 0.4rem 1rem;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+    border-radius: 5px;
+}
+
+.product-info {
+    padding: 1.5rem;
+}
+
+.product-category {
+    font-family: 'Nunito Sans', sans-serif;
+    font-size: 0.85rem;
+    color: #B3B2B2;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 600;
+}
+
+.product-name {
+    font-family: 'Nunito Sans', sans-serif;
+    font-size: 1.1rem;
+    color: #0D0D0D;
+    margin: 0.5rem 0 0 0;
+    font-weight: 700;
+}
+
+.product-price {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.8rem;
+    color: #FF9D00;
+    letter-spacing: 1px;
+}
+
+.btn-add-cart {
+    background-color: #2C2C2C;
+    color: #FAFAFA;
+    border: none;
+    padding: 0.6rem 1.5rem;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1rem;
+    letter-spacing: 1px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-add-cart:hover {
+    background-color: #FF9D00;
+    transform: translateX(3px);
+}
+
+/* ========== BRANDS SECTION (index) ========== */
+
+.brands-section {
+  background: linear-gradient(135deg, #0D0D0D 0%, #2C2C2C 100%);
+  padding: 4rem 0;
+}
+
+.brand-name {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 2.8rem;
+  letter-spacing: 4px;
+  margin-bottom: 2rem;
+  text-transform: uppercase;
+}
+
+.brand-name .brand-part-white {
+  color: #ffffff;
+}
+
+.brand-name .brand-part-orange {
+  color: #FF9D00;
+  margin-left: 0.25rem;
+}
+
+.marcas-carousel .item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem 0;
+}
+
+.brand-logo {
+  max-height: 80px;
+  width: auto;
+  object-fit: contain;
+  filter: grayscale(1);
+  opacity: 0.9;
+  transition:
+    transform 0.2s ease,
+    opacity 0.2s ease,
+    filter 0.2s ease;
+}
+
+.brand-logo:hover {
+  transform: scale(1.05);
+  opacity: 1;
+  filter: none;
+}
+
+.marcas-carousel.owl-theme .owl-nav {
+  margin-top: 1.5rem;
+}
+
+.marcas-carousel.owl-theme .owl-nav [class*='owl-'] {
+  border-radius: 50%;
+  padding: 0.35rem 0.75rem;
+  background-color: #FF9D00;
+  color: #ffffff;
+  font-size: 1.25rem;
+  margin: 0 0.25rem;
+}
+
+.marcas-carousel.owl-theme .owl-nav [class*='owl-']:hover {
+  background-color: #FFD166;
+  color: #1F1F1F;
+}
+
+.marcas-carousel.owl-theme .owl-dots .owl-dot span {
+  width: 8px;
+  height: 8px;
+  margin: 5px 4px;
+  background: #C2C2C2;
+}
+
+.marcas-carousel.owl-theme .owl-dots .owl-dot.active span {
+  background: #FF9D00;
+}
+
+/* ========== FOOTER (global) ========== */
+
+.footer {
+    background-color: #0D0D0D;
+    color: #FAFAFA;
+    padding: 60px 0 20px;
+}
+
+.footer-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 2rem;
+    letter-spacing: 2px;
+    margin-bottom: 1rem;
+    color: #FAFAFA;
+}
+
+.footer-title span {
+    color: #FF9D00;
+}
+
+.footer-subtitle {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.3rem;
+    color: #FF9D00;
+    letter-spacing: 1px;
+    margin-bottom: 1rem;
+}
+
+.footer-text {
+    font-family: 'Nunito Sans', sans-serif;
+    font-size: 0.95rem;
+    color: #B3B2B2;
+    margin-bottom: 1rem;
+}
+
+.social-links {
+    margin-top: 2rem;
+}
+
+.social-link {
+    font-family: 'Nunito Sans', sans-serif;
+    color: #FF9D00;
+    text-decoration: none;
+    font-size: 1.5rem;
+    transition: color 0.3s ease;
+}
+
+.social-link:hover {
+    color: #FFD166;
+}
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links li {
+    margin-bottom: 0.8rem;
+}
+
+.footer-links a {
+    font-family: 'Nunito Sans', sans-serif;
+    color: #B3B2B2;
+    text-decoration: none;
+    font-size: 0.95rem;
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: #FF9D00;
+}
+
+.footer-links span {
+    color: #FAFAFA;
+    font-weight: 600;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(179, 178, 178, 0.3);
+    color: #B3B2B2;
+    font-family: 'Nunito Sans', sans-serif;
+    font-size: 0.9rem;
+    padding-top: 1rem;
+    margin-top: 1.5rem;
+}
+
+/* ========== PRODUCTOS PAGE (productos.html) ========== */
+
+#cart-badge {
+    position: absolute;
+    top: -6px;
+    right: -6px;
+    background-color: #dc3545;
+    color: #ffffff;
+    border-radius: 50%;
+    padding: 2px 6px;
+    font-size: 0.75rem;
+    font-weight: bold;
+    display: none;
+}
+
+/* Ancho del offcanvas del carrito */
+.offcanvas {
+    width: 450px !important;
+}
+
+@media (max-width: 768px) {
+    .offcanvas {
+        width: 100% !important;
+    }
+}
+
+/* Cards de productos (productos.html) */
+
+.product-image-container {
+    position: relative;
+    aspect-ratio: 4 / 3;             /* todas las fotos tienen la misma proporción */
+    height: auto;
+    overflow: hidden;
+    border-radius: 8px 8px 0 0;
+    background-color: #FAFAFA;
+}
+
+.product-image-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;               /* recorta un poco pero mantiene la foto legible */
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+/* efecto de zoom suave al pasar por la card */
+.product-card:hover .product-image-container img {
+    transform: scale(1.05);
+}
+
+.btn-agregar {
+    background-color: #FF9D00;
+    color: #FAFAFA;
+    border: none;
+    padding: 10px;
+    border-radius: 6px;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.btn-agregar:hover {
+    background-color: #FFD166;
+    transform: translateY(-2px);
+}
+
+/* Botón de finalizar compra (offcanvas) */
+.checkout-button {
+    background-color: #FF9D00;
+    color: #FAFAFA;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.2rem;
+    transition: all 0.3s ease;
+}
+
+.checkout-button:hover {
+    background-color: #FFD166;
+}
+
+/* Botones del modal de checkout */
+.btn-checkout-whatsapp {
+    padding: 12px;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.1rem;
+}
+
+.btn-checkout-email {
+    padding: 12px;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.1rem;
+    background-color: #FF9D00;
+    color: #FAFAFA;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.btn-checkout-email:hover {
+    background-color: #FFD166;
+    color: #0D0D0D;
+}
+
+/* ========== CONTACTO PAGE (contacto.html) ========== */
+
+
+/* Hero Section */
+.contact-hero {
+    background: linear-gradient(135deg, #0D0D0D 0%, #2C2C2C 100%);
+    padding: 80px 0 60px;
+    color: #FAFAFA;
+    position: relative;
+    overflow: hidden;
+}
+
+.contact-hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 50%;
+    height: 100%;
+    background: url("../img/Sucursal2.png") center/cover;
+    opacity: 0.15;
+}
+
+.contact-hero h1 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 3.5rem;
+    margin-bottom: 1rem;
+    position: relative;
+    z-index: 1;
+}
+
+.contact-hero p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+    position: relative;
+    z-index: 1;
+}
+
+.contact-hero .highlight {
+    color: #FF9D00;
+}
+
+/* Info Cards */
+.info-card {
+    background: white;
+    border-radius: 12px;
+    padding: 2rem;
+    height: 100%;
+    border: 2px solid transparent;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.info-card:hover {
+    border-color: #FF9D00;
+    transform: translateY(-5px);
+    box-shadow: 0 8px 24px rgba(255, 157, 0, 0.15);
+}
+
+.info-card-icon {
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, #FF9D00, #FFD166);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1.5rem;
+}
+
+.info-card-icon svg {
+    color: white;
+}
+
+.info-card h3 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.5rem;
+    color: #0D0D0D;
+    margin-bottom: 1rem;
+}
+
+.info-card p {
+    color: #2C2C2C;
+    margin-bottom: 0.5rem;
+}
+
+.info-card a {
+    color: #FF9D00;
+    text-decoration: none;
+    font-weight: 700;
+    transition: color 0.3s ease;
+}
+
+.info-card a:hover {
+    color: #FFD166;
+}
+
+/* Sucursales */
+.sucursal-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+    height: 100%;
+}
+
+.sucursal-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 28px rgba(0,0,0,0.15);
+}
+
+.sucursal-image {
+    height: 220px;
+    overflow: hidden;
+    position: relative;
+}
+
+.sucursal-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.sucursal-card:hover .sucursal-image img {
+    transform: scale(1.1);
+}
+
+.sucursal-badge {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: #FF9D00;
+    color: white;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.sucursal-body {
+    padding: 1.8rem;
+}
+
+.sucursal-body h3 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.6rem;
+    color: #0D0D0D;
+    margin-bottom: 1rem;
+}
+
+.sucursal-info {
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.sucursal-info svg {
+    color: #FF9D00;
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+.sucursal-info p {
+    margin: 0;
+    color: #2C2C2C;
+    line-height: 1.6;
+}
+
+.btn-ver-mapa {
+    background: #FF9D00;
+    color: white;
+    border: none;
+    padding: 10px 24px;
+    border-radius: 6px;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 1rem;
+}
+
+.btn-ver-mapa:hover {
+    background: #FFD166;
+    color: #0D0D0D;
+    transform: translateX(5px);
+}
+
+/* Formulario */
+.contact-form-section {
+    background: white;
+    border-radius: 16px;
+    padding: 3rem;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+}
+
+.contact-form-section h2 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 2.5rem;
+    color: #0D0D0D;
+    margin-bottom: 1rem;
+}
+
+.contact-form-section .lead {
+    color: #2C2C2C;
+    margin-bottom: 2rem;
+}
+
+.form-label {
+    font-weight: 700;
+    color: #0D0D0D;
+    margin-bottom: 0.5rem;
+}
+
+.form-control,
+.form-select {
+    border: 2px solid #E0E0E0;
+    border-radius: 8px;
+    padding: 12px 16px;
+    transition: all 0.3s ease;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #FF9D00;
+    box-shadow: 0 0 0 0.2rem rgba(255, 157, 0, 0.15);
+}
+
+.form-control.is-invalid,
+.form-select.is-invalid {
+    border-color: #dc3545;
+}
+
+.form-control.is-valid,
+.form-select.is-valid {
+    border-color: #28a745;
+}
+
+.invalid-feedback,
+.valid-feedback {
+    font-size: 0.875rem;
+    font-weight: 600;
+}
+
+.btn-submit {
+    background: #FF9D00;
+    color: white;
+    border: none;
+    padding: 14px 40px;
+    border-radius: 8px;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.3rem;
+    transition: all 0.3s ease;
+    letter-spacing: 0.5px;
+}
+
+.btn-submit:hover {
+    background: #FFD166;
+    color: #0D0D0D;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(255, 157, 0, 0.3);
+}
+
+.btn-submit:disabled {
+    background: #B3B2B2;
+    cursor: not-allowed;
+}
+
+/* FAQ Section */
+.faq-section {
+    background: linear-gradient(135deg, #2C2C2C 0%, #0D0D0D 100%);
+    color: white;
+    padding: 60px 0;
+    margin-top: 80px;
+}
+
+.faq-section h2 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.faq-section .highlight {
+    color: #FF9D00;
+}
+
+.accordion-item {
+    background: rgba(250, 250, 250, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    margin-bottom: 1rem;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.accordion-button {
+    background: transparent;
+    color: white;
+    font-weight: 700;
+    padding: 1.25rem 1.5rem;
+    font-size: 1.05rem;
+}
+
+.accordion-button:not(.collapsed) {
+    background: rgba(255, 157, 0, 0.1);
+    color: #FF9D00;
+}
+
+.accordion-button:focus {
+    box-shadow: 0 0 0 0.2rem rgba(255, 157, 0, 0.25);
+    border-color: #FF9D00;
+}
+
+.accordion-button::after {
+    filter: brightness(0) invert(1);
+}
+
+.accordion-body {
+    background: rgba(0, 0, 0, 0.2);
+    color: #E0E0E0;
+    padding: 1.5rem;
+    line-height: 1.7;
+}
+
+/* Alert Success */
+.alert-custom-success {
+    background: linear-gradient(135deg, #28a745, #20c997);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+    display: none;
+}
+
+.alert-custom-success strong {
+    font-size: 1.1rem;
+}
+
+/* ========== RESPONSIVE DESIGN ========== */
+
+@media (max-width: 991px) {
+    .hero-title {
+        font-size: 3rem;
+    }
+
+    .hero-subtitle {
+        font-size: 1.1rem;
+    }
+
+    .search-bar {
+        width: 100%;
+        margin: 1rem 0;
+    }
+
+    .category-name {
+        font-size: 2rem;
+    }
+
+    .section-title {
+        font-size: 2.5rem;
+    }
+
+    .brand-intro-title {
+        font-size: 2.5rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .contact-hero h1 {
+        font-size: 2.5rem;
+    }
+
+    .contact-hero::before {
+        width: 100%;
+        opacity: 0.08;
+    }
+
+    .contact-form-section {
+        padding: 2rem 1.5rem;
+    }
+
+    .section-title {
+        font-size: 2.2rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .hero-title {
+        font-size: 2.5rem;
+    }
+
+    .category-card {
+        height: 200px;
+    }
+
+    .category-name {
+        font-size: 1.5rem;
+    }
+
+    .brand-name {
+        font-size: 2rem;
+    }
+
+    .brand-intro-title {
+        font-size: 2rem;
+    }
+
+    .brand-intro-text {
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 768px) {
+  .category-card-nina .category-image {
+    object-position: 50% 20%; /* probá 0%, 10%, 20% hasta que te guste */
+  }
+}
+
+@media (max-width: 768px) {
+  .category-image--man {
+    object-position: center 10%; /* mueve un poco más arriba en pantallas chicas */
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-banner {
+    min-height: 80vh;
+    background-attachment: scroll;  /* los fixed en mobile a veces se rompen */
+    background-position: 70% center;
+  }
+}
+
+@media (min-width: 576px) and (max-width: 991.98px) {
+  .hero-banner {
+    background-attachment: scroll;  /* quita el efecto fixed que recorta feo */
+    background-position: 70% 15%;   /* mueve un poco el encuadre (probá 20–30%) */
+    min-height: 80vh;              /* un toque más bajito que desktop */
+  }
+}
+/* ========== NOSOTROS / ABOUT PAGE ========== */
+
+.about-hero {
+    background: linear-gradient(135deg, #0D0D0D 0%, #2C2C2C 100%);
+    color: #FAFAFA;
+    padding: 80px 0 60px;
+}
+
+.about-hero-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 3.5rem;
+    letter-spacing: 3px;
+    margin-bottom: 1rem;
+}
+
+.about-hero-title span {
+    color: #FF9D00;
+}
+
+.about-hero-subtitle {
+    font-family: 'Nunito Sans', sans-serif;
+    font-size: 1.15rem;
+    color: #FAFAFA;
+    max-width: 600px;
+    margin-bottom: 2rem;
+}
+
+.about-pill {
+    display: inline-block;
+    background-color: #FF9D00;
+    color: #FAFAFA;
+    border-radius: 999px;
+    padding: 0.25rem 0.9rem;
+    font-family: 'Nunito Sans', sans-serif;
+    font-size: 0.8rem;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    margin-bottom: 0.75rem;
+}
+
+.about-hero-list {
+    list-style: none;
+    padding-left: 0;
+    margin: 0;
+}
+
+.about-hero-list li {
+    font-family: 'Nunito Sans', sans-serif;
+    font-size: 0.95rem;
+    margin-bottom: 0.4rem;
+}
+
+/* Secciones generales */
+
+.about-section {
+    padding: 60px 0;
+    background-color: #FFFFFF;
+}
+
+.about-section.alt {
+    background-color: #FAFAFA;
+}
+
+.about-section-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 2.5rem;
+    letter-spacing: 2px;
+    color: #0D0D0D;
+    margin-bottom: 1.5rem;
+}
+
+.about-section-subtitle {
+    font-family: 'Nunito Sans', sans-serif;
+    font-size: 1rem;
+    color: #2C2C2C;
+    margin-bottom: 1.5rem;
+    max-width: 620px;
+}
+
+.about-list {
+    padding-left: 1.2rem;
+    font-family: 'Nunito Sans', sans-serif;
+    color: #2C2C2C;
+}
+
+.about-list li::marker {
+    margin-bottom: 0.4rem;
+    color: #FF9D00;
+}
+
+
+
+/* Imágenes */
+
+.about-image-wrapper {
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+.about-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.about-image-wrapper:hover .about-image {
+    transform: scale(1.05);
+}
+
+/* Tarjetas de misión / visión / valores */
+
+.about-card {
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 1.8rem;
+    height: 100%;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+    border: 1px solid rgba(0, 0, 0, 0.03);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.about-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+}
+
+.about-card h3 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.4rem;
+    letter-spacing: 1px;
+    margin-bottom: 0.6rem;
+    color: #FF9D00;
+}
+
+.about-card p {
+    font-family: 'Nunito Sans', sans-serif;
+    font-size: 0.95rem;
+    color: #2C2C2C;
+    margin-bottom: 0;
+}
+
+/* Equipo */
+
+.about-team-card {
+    text-align: center;
+}
+
+.about-team-avatar {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    margin: 0 auto 1rem;
+    overflow: hidden;
+    border: 3px solid #FF9D00;
+}
+
+.about-team-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.about-team-name {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.4rem;
+    letter-spacing: 1px;
+    margin-bottom: 0.25rem;
+}
+
+.about-team-role {
+    font-family: 'Nunito Sans', sans-serif;
+    font-size: 0.95rem;
+    color: #B3B2B2;
+    margin-bottom: 0.5rem;
+}
+
+.about-team-text {
+    font-family: 'Nunito Sans', sans-serif;
+    font-size: 0.9rem;
+    color: #2C2C2C;
+}
+
+/* Video */
+
+.about-video-wrapper {
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* Footer pequeño ajuste para el logo */
+.footer-title span {
+    color: #FAFAFA;
+}
+.about-title {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 3rem;           
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  margin-bottom: 1.5rem;
+}
+
+/* "NUESTRA" en blanco */
+.about-title .about-part-white {
+  color: #000000;
+}
+
+/* "HISTORIA" en naranja */
+.about-title .about-part-orange {
+  color: #FF9D00;            
+  margin-left: 0.25rem;      
+}
+
+
+
